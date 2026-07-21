@@ -206,7 +206,19 @@
     { "AudioId": 95070132184393,  "Name": "Siliwa Hay",               "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
     { "AudioId": 105938599294724, "Name": "The Fate Of Ophelia",      "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
     { "AudioId": 104275920345681, "Name": "Mencari Alasan",           "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
-    { "AudioId": 118017904869544, "Name": "Ngelmu Kyai Petruk",       "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 }
+    { "AudioId": 118017904869544, "Name": "Ngelmu Kyai Petruk",       "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+
+    { "AudioId": 118547099445367,  "Name": "Rave Love",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 102929732860311,  "Name": "Tell Me Why",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 105270797694268,  "Name": "We The Loadest",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 96809506297545,  "Name": "Fck Sht Up",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 86168064551508,  "Name": "Fellin High",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 76118397297308,  "Name": "Love Don't Let Me Go",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 76128297618848,  "Name": "Our Life",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 72538532649755,  "Name": "What The Helly",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+    { "AudioId": 113706920208015,  "Name": "Kiss Kiss",              "Creator": "Unknown Artist", "Time": "0:00", "Thumbnail": "rbxassetid://88855606823087", "Speed": 0.43 },
+
+
   ],
   "Albums": [
     {
@@ -232,6 +244,15 @@
         129930321946432, 132935369630937, 127773925639413, 90983171271313,
         135136280823192, 95070132184393, 105938599294724, 104275920345681,
         118017904869544
+      ]
+    },
+    {
+      "Name": "Titan",
+      "Thumbnail": "rbxassetid://0",
+      "SongIds": [
+        102929732860311, 105270797694268, 96809506297545, 86168064551508,
+        76118397297308, 76128297618848, 72538532649755, 113706920208015,
+        118547099445367
       ]
     }
   ]
